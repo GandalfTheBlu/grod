@@ -1,0 +1,56 @@
+{
+  "jugs": [
+    {
+      "id": 1,
+      "seedType": "green_lentils",
+      "amountDl": 1.5,
+      "startTime": 1775478600000,
+      "lastRinsedAt": null,
+      "bakingSodaMl": 0
+    },
+    {
+      "id": 2,
+      "seedType": "chickpeas",
+      "amountDl": 2,
+      "startTime": 1775478600000,
+      "lastRinsedAt": null,
+      "bakingSodaMl": 2
+    },
+    {
+      "id": 3,
+      "seedType": "popcorn",
+      "amountDl": 1.5,
+      "startTime": 1775478600000,
+      "lastRinsedAt": null,
+      "bakingSodaMl": 2
+    },
+    {
+      "id": 4,
+      "seedType": null,
+      "amountDl": null,
+      "startTime": null,
+      "lastRinsedAt": null
+    },
+    {
+      "id": 5,
+      "seedType": null,
+      "amountDl": null,
+      "startTime": null,
+      "lastRinsedAt": null
+    },
+    {
+      "id": 6,
+      "seedType": null,
+      "amountDl": null,
+      "startTime": null,
+      "lastRinsedAt": null
+    }
+  ],
+  "inventory": {
+    "green_lentils": 1480,
+    "chickpeas": 650,
+    "popcorn": 145,
+    "mung_beans": 800
+  },
+  "harvestLog": []
+}

@@ -1,0 +1,138 @@
+{
+  "settings": {
+    "rinseIntervalHours": 12
+  },
+  "seeds": {
+    "green_lentils": {
+      "id": "green_lentils",
+      "name": "Gröna linser",
+      "soakHours": 8,
+      "growHours": 60,
+      "gramsPer100ml": 80,
+      "yieldMultiplier": 2.2,
+      "lowStockThresholdGrams": 200,
+      "color": "#4caf50",
+      "nutrition": {
+        "dry": {
+          "calories": 352,
+          "protein": 25.8,
+          "carbs": 60.1,
+          "fat": 1.1,
+          "fiber": 10.7,
+          "vitaminC": 4.4,
+          "iron": 7.6,
+          "folate": 479
+        },
+        "sprouted": {
+          "calories": 106,
+          "protein": 8.96,
+          "carbs": 22.1,
+          "fat": 0.5,
+          "fiber": 5.3,
+          "vitaminC": 16.5,
+          "iron": 3.2,
+          "folate": 92
+        }
+      }
+    },
+    "chickpeas": {
+      "id": "chickpeas",
+      "name": "Kikärtor",
+      "soakHours": 12,
+      "growHours": 72,
+      "gramsPer100ml": 75,
+      "yieldMultiplier": 2.5,
+      "lowStockThresholdGrams": 300,
+      "color": "#ffc107",
+      "bakingSodaMl": 2,
+      "nutrition": {
+        "dry": {
+          "calories": 364,
+          "protein": 19.3,
+          "carbs": 60.7,
+          "fat": 6,
+          "fiber": 17.4,
+          "vitaminC": 1.3,
+          "iron": 6.2,
+          "folate": 557
+        },
+        "sprouted": {
+          "calories": 122,
+          "protein": 8.9,
+          "carbs": 22.5,
+          "fat": 2.3,
+          "fiber": 7.6,
+          "vitaminC": 10.9,
+          "iron": 2.8,
+          "folate": 125
+        }
+      }
+    },
+    "popcorn": {
+      "id": "popcorn",
+      "name": "Popcorn",
+      "soakHours": 12,
+      "growHours": 72,
+      "gramsPer100ml": 70,
+      "yieldMultiplier": 2,
+      "lowStockThresholdGrams": 200,
+      "color": "#ff9800",
+      "bakingSodaMl": 2,
+      "nutrition": {
+        "dry": {
+          "calories": 365,
+          "protein": 9.4,
+          "carbs": 74.3,
+          "fat": 4.7,
+          "fiber": 7.3,
+          "vitaminC": 0,
+          "iron": 2.7,
+          "folate": 19
+        },
+        "sprouted": {
+          "calories": 96,
+          "protein": 3.9,
+          "carbs": 21,
+          "fat": 1.3,
+          "fiber": 3.1,
+          "vitaminC": 8,
+          "iron": 1,
+          "folate": 25
+        }
+      }
+    },
+    "mung_beans": {
+      "id": "mung_beans",
+      "name": "Black Eye-bönor",
+      "soakHours": 8,
+      "growHours": 48,
+      "gramsPer100ml": 72,
+      "yieldMultiplier": 3,
+      "lowStockThresholdGrams": 200,
+      "color": "#212626",
+      "bakingSodaMl": 2,
+      "nutrition": {
+        "dry": {
+          "calories": 336,
+          "protein": 23.5,
+          "carbs": 57.3,
+          "fat": 1.3,
+          "fiber": 10.6,
+          "vitaminC": 1.5,
+          "iron": 8.0,
+          "folate": 208
+        },
+        "sprouted": {
+          "calories": 101,
+          "protein": 9.0,
+          "carbs": 17.8,
+          "fat": 0.6,
+          "fiber": 5.4,
+          "vitaminC": 17.7,
+          "iron": 2.7,
+          "folate": 105
+        }
+      }
+    }
+  }
+}
